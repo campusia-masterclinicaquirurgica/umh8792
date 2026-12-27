@@ -1,0 +1,77 @@
+{
+  "slug": "umh8792",
+  "name": "umh8792",
+  "tagline": "Investigación sobre los problemas en obstetricia, reproducción humana y contracepción (UMH 8792)",
+  "description": "Ocho laboratorios de investigación en obstetricia, reproducción humana y contracepción (categorías del parto pretérmino y cérvix corto, consenso Delphi del crecimiento fetal restringido, criterios de preeclampsia y cociente sFlt-1/PlGF, RAR y NNT de un ensayo, seminograma con los límites de la OMS 2021, criterios de Bolonia, clasificación ESHRE/ESGE e índice de Pearl), un espacio para preparar casos clínicos y un test de práctica. Asignatura UMH 8792, Máster Universitario en Investigación Clínica y Quirúrgica.",
+  "eyebrow": "UMH 8792 · Máster Universitario en Investigación Clínica y Quirúrgica",
+  "h1": "Del embarazo y la consulta de reproducción *a la pregunta de investigación*",
+  "lede": "Ocho laboratorios, tus casos clínicos y un test de práctica.",
+  "logo_icon": "target",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "casos.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh8792 · Research in obstetrics, human reproduction and contraception"
+    },
+    "pt": {
+      "title": "umh8792 · Investigação em obstetrícia, reprodução humana e contraceção"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "María Isabel Acién Sánchez",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Rosa María Bermejo de las Heras",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Ángeles Gómez Martínez",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana María Palacios Marqués",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Josefa García Teruel",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco José Quereda Seguí",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0003-4521-9033"
+    }
+  ],
+  "version": "0.9.0"
+}
